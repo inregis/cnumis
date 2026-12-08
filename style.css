@@ -58,7 +58,7 @@ nav#menu {
 }
 
 header img {
-  width: 20%;
+  width: 18%;
   margin-right: auto;
   order: 1;
 }
@@ -76,12 +76,13 @@ nav#menu a {
   color:var(--texto-inverso);
   font-weight: 600;
   padding: 8px 10px;
-  border-radius: 5px;
+  border-radius: 10px;
   text-shadow: 0.3px 0.3px 1px black;
   transition: background-color 0.4s, color 0.4s, font-size 0.4s;  
 }
 
 nav#menu a:hover {
+  background-color: var(--destaque-inverso);
   font-size: 0.8em;
   color: var(--texto-link);
 }
