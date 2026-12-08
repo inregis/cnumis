@@ -116,8 +116,7 @@ main h1 {
 
 main p {
   color: var(--texto);
-  font-weight: bold;
-  font-size: 1em;
+  font-size: 0.8em;
   padding: 15px;
   text-align: justify;
   text-indent: 30px;
